@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Light Mode. -->
+    <style name="Base.Theme.MyApplication" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!--
+        <item name="colorPrimary">@color/my_light_primary</item>
+        -->
+    </style>
+
+    <style name="Theme.MyApplication" parent="Base.Theme.MyApplication" />
+
+    <!-- Style riêng cho Bottom Navigation View -->
+    <style name="Widget.App.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <!-- Sử dụng bảng màu chúng ta vừa tạo -->
+        <item name="itemIconTint">@color/bottom_nav_icon_tint</item>
+        <!-- Bạn cũng có thể tùy chỉnh màu chữ nếu muốn -->
+        <item name="itemTextColor">@color/bottom_nav_icon_tint</item>
+    </style>
+</resources>

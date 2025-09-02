@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nhaAnToanFragment">
+
+    <fragment
+        android:id="@+id/nhaAnToanFragment"
+        android:name="com.example.myapplication.ui.nhaantoan.NhaAnToanFragment"
+        android:label="Nhà An Toàn"
+        tools:layout="@layout/fragment_nha_an_toan" />
+
+    <fragment
+        android:id="@+id/anhSangFragment"
+        android:name="com.example.myapplication.ui.anhsang.AnhSangFragment"
+        android:label="Ánh Sáng"
+        tools:layout="@layout/fragment_anh_sang" />
+
+    <fragment
+        android:id="@+id/khoaCuaFragment"
+        android:name="com.example.myapplication.ui.khoacua.KhoaCuaFragment"
+        android:label="Khóa Cửa"
+        tools:layout="@layout/fragment_khoa_cua" />
+
+    <fragment
+        android:id="@+id/caiDatFragment"
+        android:name="com.example.myapplication.ui.caidat.CaiDatFragment"
+        android:label="Cài Đặt"
+        tools:layout="@layout/fragment_cai_dat" />
+
+    <!-- Bạn cũng có thể định nghĩa màn hình quản lý user ở đây -->
+    <fragment
+        android:id="@+id/quanLyUserFragment"
+        android:name="com.example.myapplication.ui.khoacua.QuanLyUserFragment"
+        android:label="Quản Lý Người Dùng"
+        tools:layout="@layout/fragment_quan_ly_user" />
+
+
+
+</navigation>

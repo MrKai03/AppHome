@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nhaAnToanFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Nhà An Toàn" />
+
+    <item
+        android:id="@+id/anhSangFragment"
+        android:icon="@drawable/ic_lightbulb"
+        android:title="Ánh Sáng" />
+
+    <item
+        android:id="@+id/khoaCuaFragment"
+        android:icon="@drawable/ic_lock"
+        android:title="Khóa Cửa" />
+
+    <item
+        android:id="@+id/caiDatFragment"
+        android:icon="@drawable/ic_settings"
+        android:title="Cài Đặt" />
+
+</menu>
